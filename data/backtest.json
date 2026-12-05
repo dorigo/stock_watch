@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T18:39+08:00",
- "start": "2024-10-14",
- "end": "2026-11-27",
+ "generated": "2026-12-05T18:55+08:00",
+ "start": "2024-10-21",
+ "end": "2026-12-04",
  "stocks": 43,
  "horizons": [
   5,
@@ -10,15 +10,15 @@
  "cooldown": 5,
  "baseline": {
   "5": {
-   "n": 21411,
-   "mean": 0.7,
-   "median": 0.11,
-   "win": 50.2
+   "n": 21416,
+   "mean": 0.78,
+   "median": 0.21,
+   "win": 50.7
   },
   "20": {
-   "n": 20766,
-   "mean": 4.28,
-   "median": 1.63,
+   "n": 20771,
+   "mean": 4.26,
+   "median": 1.64,
    "win": 56.1
   }
  },
@@ -33,22 +33,22 @@
      "n": 1686,
      "mean": 0.77,
      "median": 0.0,
-     "win": 49.6,
-     "excess": 0.07,
+     "win": 49.5,
+     "excess": -0.01,
      "ci": [
-      -0.32,
-      0.47
+      -0.38,
+      0.39
      ]
     },
     "20": {
-     "n": 1643,
-     "mean": 4.73,
-     "median": 1.73,
-     "win": 56.4,
-     "excess": 0.46,
+     "n": 1638,
+     "mean": 4.68,
+     "median": 1.63,
+     "win": 56.2,
+     "excess": 0.42,
      "ci": [
-      -0.44,
-      1.37
+      -0.41,
+      1.26
      ]
     }
    }
@@ -60,25 +60,25 @@
    "desc": "買盤持續聚集（網站的「分數連升」標籤）",
    "stats": {
     "5": {
-     "n": 534,
-     "mean": 0.37,
-     "median": 0.11,
-     "win": 50.2,
-     "excess": -0.33,
+     "n": 532,
+     "mean": 0.39,
+     "median": 0.17,
+     "win": 50.8,
+     "excess": -0.39,
      "ci": [
-      -1.01,
-      0.38
+      -1.1,
+      0.28
      ]
     },
     "20": {
-     "n": 523,
-     "mean": 5.12,
-     "median": 2.2,
-     "win": 58.3,
-     "excess": 0.85,
+     "n": 521,
+     "mean": 5.1,
+     "median": 2.24,
+     "win": 58.7,
+     "excess": 0.84,
      "ci": [
-      -0.7,
-      2.53
+      -0.8,
+      2.48
      ]
     }
    }
@@ -90,25 +90,25 @@
    "desc": "多項籌碼訊號同時偏多",
    "stats": {
     "5": {
-     "n": 1295,
-     "mean": 0.83,
+     "n": 1281,
+     "mean": 0.87,
      "median": 0.0,
-     "win": 49.2,
-     "excess": 0.13,
+     "win": 49.4,
+     "excess": 0.1,
      "ci": [
-      -0.25,
-      0.53
+      -0.34,
+      0.51
      ]
     },
     "20": {
-     "n": 1265,
+     "n": 1253,
      "mean": 5.19,
-     "median": 1.92,
+     "median": 1.99,
      "win": 57.6,
-     "excess": 0.91,
+     "excess": 0.93,
      "ci": [
-      -0.08,
-      1.86
+      -0.07,
+      1.97
      ]
     }
    }
@@ -120,25 +120,25 @@
    "desc": "籌碼在短時間內明顯轉壞（網站的「分數大減」標籤）",
    "stats": {
     "5": {
-     "n": 1711,
-     "mean": 1.02,
-     "median": 0.44,
+     "n": 1712,
+     "mean": 1.06,
+     "median": 0.45,
      "win": 53.4,
-     "excess": 0.32,
+     "excess": 0.29,
      "ci": [
-      -0.05,
-      0.69
+      -0.08,
+      0.66
      ]
     },
     "20": {
-     "n": 1661,
-     "mean": 4.53,
-     "median": 2.13,
-     "win": 57.0,
-     "excess": 0.25,
+     "n": 1662,
+     "mean": 4.47,
+     "median": 2.04,
+     "win": 56.9,
+     "excess": 0.21,
      "ci": [
-      -0.53,
-      1.08
+      -0.59,
+      1.01
      ]
     }
    }
@@ -150,25 +150,25 @@
    "desc": "「法人在撤、散戶在接」的組合",
    "stats": {
     "5": {
-     "n": 1132,
-     "mean": 0.73,
-     "median": 0.23,
-     "win": 51.3,
-     "excess": 0.03,
+     "n": 1130,
+     "mean": 0.76,
+     "median": 0.28,
+     "win": 51.9,
+     "excess": -0.01,
      "ci": [
-      -0.39,
-      0.46
+      -0.46,
+      0.41
      ]
     },
     "20": {
-     "n": 1095,
-     "mean": 3.35,
-     "median": 1.27,
-     "win": 54.3,
-     "excess": -0.92,
+     "n": 1098,
+     "mean": 3.29,
+     "median": 1.19,
+     "win": 54.2,
+     "excess": -0.98,
      "ci": [
-      -1.87,
-      0.06
+      -1.97,
+      0.07
      ]
     }
    }
@@ -180,25 +180,25 @@
    "desc": "原本有買盤，突然完全消失",
    "stats": {
     "5": {
-     "n": 1136,
+     "n": 1140,
      "mean": 1.01,
-     "median": 0.57,
-     "win": 54.0,
-     "excess": 0.31,
+     "median": 0.55,
+     "win": 53.8,
+     "excess": 0.23,
      "ci": [
-      -0.13,
-      0.76
+      -0.21,
+      0.67
      ]
     },
     "20": {
-     "n": 1099,
-     "mean": 4.31,
-     "median": 2.02,
-     "win": 57.5,
-     "excess": 0.03,
+     "n": 1104,
+     "mean": 4.16,
+     "median": 1.98,
+     "win": 57.3,
+     "excess": -0.1,
      "ci": [
-      -0.9,
-      0.98
+      -1.05,
+      0.88
      ]
     }
    }
@@ -211,24 +211,24 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 40,
-     "mean20": 3.24
+     "n": 39,
+     "mean20": 3.42
     },
     "up3": {
      "n": 9,
      "mean20": 6.87
     },
     "score50": {
-     "n": 28,
-     "mean20": 4.1
+     "n": 27,
+     "mean20": 4.34
     },
     "chg5_dn20": {
      "n": 43,
-     "mean20": 2.51
+     "mean20": 2.6
     },
     "inst_sell3_margin_up": {
      "n": 32,
-     "mean20": 3.51
+     "mean20": 3.48
     },
     "score_low": {
      "n": 26,
@@ -242,20 +242,20 @@
    "days": 511,
    "signals": {
     "chg5_up20": {
-     "n": 37,
+     "n": 38,
      "mean20": 2.2
     },
     "up3": {
-     "n": 10,
+     "n": 11,
      "mean20": -3.3
     },
     "score50": {
      "n": 34,
-     "mean20": 3.59
+     "mean20": 3.41
     },
     "chg5_dn20": {
      "n": 42,
-     "mean20": 1.4
+     "mean20": 1.34
     },
     "inst_sell3_margin_up": {
      "n": 25,
@@ -274,11 +274,11 @@
    "signals": {
     "chg5_up20": {
      "n": 36,
-     "mean20": 3.67
+     "mean20": 3.85
     },
     "up3": {
-     "n": 11,
-     "mean20": 5.81
+     "n": 10,
+     "mean20": 6.88
     },
     "score50": {
      "n": 27,
@@ -304,8 +304,8 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 45,
-     "mean20": 1.51
+     "n": 46,
+     "mean20": 1.46
     },
     "up3": {
      "n": 13,
@@ -313,15 +313,15 @@
     },
     "score50": {
      "n": 35,
-     "mean20": 0.97
+     "mean20": 0.92
     },
     "chg5_dn20": {
-     "n": 41,
-     "mean20": 2.13
+     "n": 40,
+     "mean20": 2.01
     },
     "inst_sell3_margin_up": {
      "n": 27,
-     "mean20": -0.84
+     "mean20": -0.98
     },
     "score_low": {
      "n": 25,
@@ -335,20 +335,20 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 38,
-     "mean20": 2.98
+     "n": 39,
+     "mean20": 2.69
     },
     "up3": {
-     "n": 12,
+     "n": 13,
      "mean20": -1.48
     },
     "score50": {
-     "n": 37,
-     "mean20": 1.41
+     "n": 36,
+     "mean20": 1.3
     },
     "chg5_dn20": {
      "n": 41,
-     "mean20": 2.31
+     "mean20": 1.94
     },
     "inst_sell3_margin_up": {
      "n": 24,
@@ -356,7 +356,7 @@
     },
     "score_low": {
      "n": 24,
-     "mean20": 2.08
+     "mean20": 2.03
     }
    }
   },
@@ -366,28 +366,28 @@
    "days": 507,
    "signals": {
     "chg5_up20": {
-     "n": 36,
+     "n": 37,
      "mean20": 3.12
     },
     "up3": {
      "n": 10,
-     "mean20": 5.16
+     "mean20": 6.04
     },
     "score50": {
      "n": 22,
-     "mean20": 3.93
+     "mean20": 4.23
     },
     "chg5_dn20": {
-     "n": 34,
-     "mean20": 2.64
+     "n": 33,
+     "mean20": 2.82
     },
     "inst_sell3_margin_up": {
-     "n": 50,
-     "mean20": 2.25
+     "n": 49,
+     "mean20": 2.29
     },
     "score_low": {
      "n": 20,
-     "mean20": 4.01
+     "mean20": 4.12
     }
    }
   },
@@ -406,18 +406,18 @@
     },
     "score50": {
      "n": 34,
-     "mean20": 0.23
+     "mean20": 0.04
     },
     "chg5_dn20": {
-     "n": 36,
+     "n": 37,
      "mean20": 2.1
     },
     "inst_sell3_margin_up": {
-     "n": 32,
-     "mean20": 2.26
+     "n": 31,
+     "mean20": 2.48
     },
     "score_low": {
-     "n": 21,
+     "n": 22,
      "mean20": 2.5
     }
    }
@@ -428,8 +428,8 @@
    "days": 511,
    "signals": {
     "chg5_up20": {
-     "n": 41,
-     "mean20": 2.08
+     "n": 42,
+     "mean20": 1.84
     },
     "up3": {
      "n": 16,
@@ -441,7 +441,7 @@
     },
     "chg5_dn20": {
      "n": 42,
-     "mean20": 1.18
+     "mean20": 0.8
     },
     "inst_sell3_margin_up": {
      "n": 24,
@@ -449,7 +449,7 @@
     },
     "score_low": {
      "n": 27,
-     "mean20": 3.11
+     "mean20": 2.73
     }
    }
   },
@@ -475,8 +475,8 @@
      "mean20": 6.77
     },
     "inst_sell3_margin_up": {
-     "n": 23,
-     "mean20": 1.49
+     "n": 22,
+     "mean20": 1.07
     },
     "score_low": {
      "n": 17,
@@ -490,7 +490,7 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 38,
+     "n": 39,
      "mean20": 6.38
     },
     "up3": {
@@ -499,19 +499,19 @@
     },
     "score50": {
      "n": 24,
-     "mean20": 4.68
+     "mean20": 4.63
     },
     "chg5_dn20": {
      "n": 38,
-     "mean20": 8.67
+     "mean20": 9.2
     },
     "inst_sell3_margin_up": {
-     "n": 29,
+     "n": 30,
      "mean20": 0.22
     },
     "score_low": {
-     "n": 29,
-     "mean20": 7.6
+     "n": 28,
+     "mean20": 6.82
     }
    }
   },
@@ -521,28 +521,28 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 44,
-     "mean20": -1.02
+     "n": 43,
+     "mean20": -1.23
     },
     "up3": {
      "n": 13,
      "mean20": -4.26
     },
     "score50": {
-     "n": 38,
-     "mean20": 2.0
+     "n": 37,
+     "mean20": 2.21
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 2.31
+     "n": 42,
+     "mean20": 1.54
     },
     "inst_sell3_margin_up": {
      "n": 25,
      "mean20": 1.36
     },
     "score_low": {
-     "n": 31,
-     "mean20": -2.3
+     "n": 30,
+     "mean20": -3.29
     }
    }
   },
@@ -553,27 +553,27 @@
    "signals": {
     "chg5_up20": {
      "n": 41,
-     "mean20": 3.07
+     "mean20": 2.38
     },
     "up3": {
      "n": 12,
      "mean20": 4.8
     },
     "score50": {
-     "n": 30,
-     "mean20": 5.35
+     "n": 29,
+     "mean20": 4.63
     },
     "chg5_dn20": {
      "n": 39,
-     "mean20": 2.26
+     "mean20": 2.35
     },
     "inst_sell3_margin_up": {
      "n": 30,
      "mean20": -0.34
     },
     "score_low": {
-     "n": 27,
-     "mean20": 4.75
+     "n": 28,
+     "mean20": 3.78
     }
    }
   },
@@ -583,28 +583,28 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 42,
-     "mean20": 4.98
+     "n": 43,
+     "mean20": 4.75
     },
     "up3": {
      "n": 11,
      "mean20": 10.77
     },
     "score50": {
-     "n": 27,
-     "mean20": 6.2
+     "n": 26,
+     "mean20": 6.78
     },
     "chg5_dn20": {
-     "n": 41,
-     "mean20": 1.6
+     "n": 40,
+     "mean20": 1.8
     },
     "inst_sell3_margin_up": {
      "n": 26,
-     "mean20": 10.15
+     "mean20": 10.11
     },
     "score_low": {
-     "n": 30,
-     "mean20": 5.36
+     "n": 29,
+     "mean20": 5.77
     }
    }
   },
@@ -614,7 +614,7 @@
    "days": 511,
    "signals": {
     "chg5_up20": {
-     "n": 38,
+     "n": 39,
      "mean20": 4.4
     },
     "up3": {
@@ -622,20 +622,20 @@
      "mean20": -0.02
     },
     "score50": {
-     "n": 31,
-     "mean20": 6.72
+     "n": 30,
+     "mean20": 6.94
     },
     "chg5_dn20": {
      "n": 41,
-     "mean20": 1.38
+     "mean20": 1.0
     },
     "inst_sell3_margin_up": {
      "n": 27,
-     "mean20": 4.92
+     "mean20": 4.16
     },
     "score_low": {
-     "n": 24,
-     "mean20": 3.09
+     "n": 23,
+     "mean20": 2.34
     }
    }
   },
@@ -662,7 +662,7 @@
     },
     "inst_sell3_margin_up": {
      "n": 41,
-     "mean20": -0.53
+     "mean20": -0.86
     },
     "score_low": {
      "n": 19,
@@ -677,22 +677,22 @@
    "signals": {
     "chg5_up20": {
      "n": 37,
-     "mean20": 1.05
+     "mean20": 0.66
     },
     "up3": {
-     "n": 13,
-     "mean20": 0.41
+     "n": 12,
+     "mean20": -0.27
     },
     "score50": {
      "n": 41,
-     "mean20": 0.47
+     "mean20": 0.03
     },
     "chg5_dn20": {
-     "n": 39,
+     "n": 40,
      "mean20": 1.3
     },
     "inst_sell3_margin_up": {
-     "n": 22,
+     "n": 23,
      "mean20": 1.24
     },
     "score_low": {
@@ -707,28 +707,28 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 35,
+     "n": 36,
      "mean20": 5.35
     },
     "up3": {
-     "n": 12,
+     "n": 13,
      "mean20": 6.32
     },
     "score50": {
-     "n": 31,
-     "mean20": 6.6
+     "n": 32,
+     "mean20": 6.65
     },
     "chg5_dn20": {
-     "n": 37,
-     "mean20": 5.02
+     "n": 36,
+     "mean20": 5.08
     },
     "inst_sell3_margin_up": {
      "n": 27,
-     "mean20": 7.78
+     "mean20": 8.03
     },
     "score_low": {
      "n": 22,
-     "mean20": 5.83
+     "mean20": 6.04
     }
    }
   },
@@ -750,16 +750,16 @@
      "mean20": 7.98
     },
     "chg5_dn20": {
-     "n": 49,
-     "mean20": 5.19
+     "n": 48,
+     "mean20": 5.12
     },
     "inst_sell3_margin_up": {
      "n": 20,
-     "mean20": -0.89
+     "mean20": -1.67
     },
     "score_low": {
      "n": 38,
-     "mean20": 2.85
+     "mean20": 2.48
     }
    }
   },
@@ -781,16 +781,16 @@
      "mean20": 19.43
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 9.29
+     "n": 43,
+     "mean20": 8.8
     },
     "inst_sell3_margin_up": {
      "n": 25,
-     "mean20": 10.29
+     "mean20": 11.31
     },
     "score_low": {
      "n": 30,
-     "mean20": 5.93
+     "mean20": 5.36
     }
    }
   },
@@ -800,28 +800,28 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 40,
-     "mean20": 0.19
+     "n": 39,
+     "mean20": 0.28
     },
     "up3": {
-     "n": 15,
-     "mean20": -4.02
+     "n": 14,
+     "mean20": -4.05
     },
     "score50": {
-     "n": 42,
-     "mean20": -1.32
+     "n": 41,
+     "mean20": -1.23
     },
     "chg5_dn20": {
      "n": 42,
      "mean20": 1.83
     },
     "inst_sell3_margin_up": {
-     "n": 27,
+     "n": 28,
      "mean20": 1.56
     },
     "score_low": {
      "n": 27,
-     "mean20": 2.05
+     "mean20": 1.49
     }
    }
   },
@@ -843,16 +843,16 @@
      "mean20": 5.25
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 4.95
+     "n": 41,
+     "mean20": 4.6
     },
     "inst_sell3_margin_up": {
      "n": 28,
-     "mean20": 4.67
+     "mean20": 4.59
     },
     "score_low": {
      "n": 33,
-     "mean20": 4.06
+     "mean20": 3.72
     }
    }
   },
@@ -863,27 +863,27 @@
    "signals": {
     "chg5_up20": {
      "n": 40,
-     "mean20": 10.25
+     "mean20": 10.84
     },
     "up3": {
      "n": 14,
      "mean20": 17.42
     },
     "score50": {
-     "n": 30,
+     "n": 31,
      "mean20": 12.25
     },
     "chg5_dn20": {
-     "n": 39,
-     "mean20": 11.03
+     "n": 40,
+     "mean20": 10.3
     },
     "inst_sell3_margin_up": {
      "n": 20,
-     "mean20": 0.93
+     "mean20": -0.03
     },
     "score_low": {
-     "n": 28,
-     "mean20": 6.28
+     "n": 29,
+     "mean20": 5.44
     }
    }
   },
@@ -901,20 +901,20 @@
      "mean20": 11.01
     },
     "score50": {
-     "n": 34,
-     "mean20": 11.67
+     "n": 33,
+     "mean20": 12.21
     },
     "chg5_dn20": {
      "n": 48,
-     "mean20": 9.09
+     "mean20": 9.6
     },
     "inst_sell3_margin_up": {
      "n": 20,
      "mean20": 10.28
     },
     "score_low": {
-     "n": 26,
-     "mean20": 6.29
+     "n": 25,
+     "mean20": 6.33
     }
    }
   },
@@ -925,7 +925,7 @@
    "signals": {
     "chg5_up20": {
      "n": 45,
-     "mean20": 3.52
+     "mean20": 3.14
     },
     "up3": {
      "n": 15,
@@ -933,15 +933,15 @@
     },
     "score50": {
      "n": 42,
-     "mean20": 4.66
+     "mean20": 4.16
     },
     "chg5_dn20": {
      "n": 43,
-     "mean20": 5.31
+     "mean20": 4.77
     },
     "inst_sell3_margin_up": {
      "n": 26,
-     "mean20": 5.32
+     "mean20": 5.26
     },
     "score_low": {
      "n": 28,
@@ -956,27 +956,27 @@
    "signals": {
     "chg5_up20": {
      "n": 37,
-     "mean20": 0.62
+     "mean20": 0.47
     },
     "up3": {
      "n": 11,
      "mean20": -0.02
     },
     "score50": {
-     "n": 21,
-     "mean20": 2.8
+     "n": 20,
+     "mean20": 3.25
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 1.79
+     "n": 42,
+     "mean20": 2.02
     },
     "inst_sell3_margin_up": {
      "n": 40,
-     "mean20": 4.25
+     "mean20": 4.31
     },
     "score_low": {
-     "n": 32,
-     "mean20": -0.86
+     "n": 31,
+     "mean20": -0.61
     }
    }
   },
@@ -986,8 +986,8 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 46,
-     "mean20": 1.3
+     "n": 45,
+     "mean20": 1.38
     },
     "up3": {
      "n": 13,
@@ -995,11 +995,11 @@
     },
     "score50": {
      "n": 41,
-     "mean20": 3.5
+     "mean20": 3.13
     },
     "chg5_dn20": {
-     "n": 47,
-     "mean20": 2.69
+     "n": 48,
+     "mean20": 2.51
     },
     "inst_sell3_margin_up": {
      "n": 26,
@@ -1007,7 +1007,7 @@
     },
     "score_low": {
      "n": 27,
-     "mean20": 3.74
+     "mean20": 4.02
     }
    }
   },
@@ -1018,7 +1018,7 @@
    "signals": {
     "chg5_up20": {
      "n": 46,
-     "mean20": 3.21
+     "mean20": 3.36
     },
     "up3": {
      "n": 18,
@@ -1029,16 +1029,16 @@
      "mean20": 3.38
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 4.78
+     "n": 44,
+     "mean20": 4.39
     },
     "inst_sell3_margin_up": {
-     "n": 18,
-     "mean20": 11.1
+     "n": 17,
+     "mean20": 10.85
     },
     "score_low": {
-     "n": 33,
-     "mean20": 4.73
+     "n": 34,
+     "mean20": 4.09
     }
    }
   },
@@ -1049,27 +1049,27 @@
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 1.34
+     "mean20": 1.24
     },
     "up3": {
      "n": 14,
      "mean20": 2.37
     },
     "score50": {
-     "n": 30,
+     "n": 31,
      "mean20": 1.16
     },
     "chg5_dn20": {
      "n": 45,
-     "mean20": 1.51
+     "mean20": 1.54
     },
     "inst_sell3_margin_up": {
      "n": 28,
      "mean20": 6.32
     },
     "score_low": {
-     "n": 33,
-     "mean20": 1.73
+     "n": 32,
+     "mean20": 1.76
     }
    }
   },
@@ -1079,24 +1079,24 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 35,
+     "n": 36,
      "mean20": 4.01
     },
     "up3": {
-     "n": 12,
-     "mean20": 9.19
+     "n": 11,
+     "mean20": 10.49
     },
     "score50": {
-     "n": 33,
-     "mean20": 7.94
+     "n": 32,
+     "mean20": 8.16
     },
     "chg5_dn20": {
      "n": 39,
-     "mean20": 4.73
+     "mean20": 4.82
     },
     "inst_sell3_margin_up": {
-     "n": 28,
-     "mean20": 3.11
+     "n": 29,
+     "mean20": 2.54
     },
     "score_low": {
      "n": 24,
@@ -1118,12 +1118,12 @@
      "mean20": 7.9
     },
     "score50": {
-     "n": 31,
-     "mean20": 9.19
+     "n": 30,
+     "mean20": 9.44
     },
     "chg5_dn20": {
-     "n": 39,
-     "mean20": 13.24
+     "n": 38,
+     "mean20": 13.76
     },
     "inst_sell3_margin_up": {
      "n": 26,
@@ -1153,12 +1153,12 @@
      "mean20": 10.14
     },
     "chg5_dn20": {
-     "n": 39,
+     "n": 40,
      "mean20": 5.17
     },
     "inst_sell3_margin_up": {
-     "n": 33,
-     "mean20": 0.03
+     "n": 32,
+     "mean20": 0.38
     },
     "score_low": {
      "n": 32,
@@ -1173,27 +1173,27 @@
    "signals": {
     "chg5_up20": {
      "n": 39,
-     "mean20": 6.46
+     "mean20": 6.25
     },
     "up3": {
      "n": 10,
      "mean20": 5.96
     },
     "score50": {
-     "n": 20,
+     "n": 21,
      "mean20": 1.94
     },
     "chg5_dn20": {
-     "n": 35,
-     "mean20": 4.25
+     "n": 34,
+     "mean20": 4.58
     },
     "inst_sell3_margin_up": {
-     "n": 30,
-     "mean20": 0.28
+     "n": 29,
+     "mean20": 0.51
     },
     "score_low": {
-     "n": 30,
-     "mean20": 9.35
+     "n": 29,
+     "mean20": 9.03
     }
    }
   },
@@ -1203,28 +1203,28 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 30,
+     "n": 31,
      "mean20": 1.77
     },
     "up3": {
-     "n": 5,
+     "n": 6,
      "mean20": 2.96
     },
     "score50": {
-     "n": 25,
-     "mean20": -0.97
+     "n": 24,
+     "mean20": -0.73
     },
     "chg5_dn20": {
      "n": 30,
-     "mean20": 1.24
+     "mean20": 1.15
     },
     "inst_sell3_margin_up": {
      "n": 36,
      "mean20": -0.43
     },
     "score_low": {
-     "n": 20,
-     "mean20": -0.29
+     "n": 19,
+     "mean20": 0.06
     }
    }
   },
@@ -1234,7 +1234,7 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 44,
+     "n": 45,
      "mean20": 5.6
     },
     "up3": {
@@ -1242,12 +1242,12 @@
      "mean20": -0.07
     },
     "score50": {
-     "n": 42,
+     "n": 43,
      "mean20": 4.2
     },
     "chg5_dn20": {
      "n": 44,
-     "mean20": 3.36
+     "mean20": 3.05
     },
     "inst_sell3_margin_up": {
      "n": 20,
@@ -1255,7 +1255,7 @@
     },
     "score_low": {
      "n": 33,
-     "mean20": 4.14
+     "mean20": 4.45
     }
    }
   },
@@ -1265,7 +1265,7 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 40,
+     "n": 41,
      "mean20": 9.32
     },
     "up3": {
@@ -1273,12 +1273,12 @@
      "mean20": 18.99
     },
     "score50": {
-     "n": 22,
+     "n": 23,
      "mean20": 9.13
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 4.6
+     "n": 42,
+     "mean20": 4.5
     },
     "inst_sell3_margin_up": {
      "n": 20,
@@ -1286,7 +1286,7 @@
     },
     "score_low": {
      "n": 27,
-     "mean20": 8.28
+     "mean20": 7.74
     }
    }
   },
@@ -1296,8 +1296,8 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 43,
-     "mean20": 4.45
+     "n": 44,
+     "mean20": 4.44
     },
     "up3": {
      "n": 9,
@@ -1309,15 +1309,15 @@
     },
     "chg5_dn20": {
      "n": 43,
-     "mean20": 2.97
+     "mean20": 2.76
     },
     "inst_sell3_margin_up": {
-     "n": 16,
-     "mean20": 0.14
+     "n": 15,
+     "mean20": 0.08
     },
     "score_low": {
      "n": 33,
-     "mean20": 1.6
+     "mean20": 1.27
     }
    }
   },
@@ -1327,20 +1327,20 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 46,
-     "mean20": 10.49
+     "n": 45,
+     "mean20": 9.71
     },
     "up3": {
      "n": 15,
-     "mean20": 9.89
+     "mean20": 9.69
     },
     "score50": {
-     "n": 38,
-     "mean20": 9.8
+     "n": 37,
+     "mean20": 9.5
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 7.33
+     "n": 41,
+     "mean20": 7.11
     },
     "inst_sell3_margin_up": {
      "n": 20,
@@ -1348,7 +1348,7 @@
     },
     "score_low": {
      "n": 31,
-     "mean20": 13.03
+     "mean20": 12.77
     }
    }
   },
@@ -1363,23 +1363,23 @@
     },
     "up3": {
      "n": 17,
-     "mean20": 16.78
+     "mean20": 13.71
     },
     "score50": {
      "n": 27,
      "mean20": 15.27
     },
     "chg5_dn20": {
-     "n": 45,
-     "mean20": 10.57
+     "n": 44,
+     "mean20": 10.94
     },
     "inst_sell3_margin_up": {
      "n": 23,
-     "mean20": 6.0
+     "mean20": 6.67
     },
     "score_low": {
-     "n": 42,
-     "mean20": 8.51
+     "n": 41,
+     "mean20": 8.87
     }
    }
   },
@@ -1397,20 +1397,20 @@
      "mean20": 0.66
     },
     "score50": {
-     "n": 27,
-     "mean20": 5.49
+     "n": 26,
+     "mean20": 6.15
     },
     "chg5_dn20": {
-     "n": 37,
-     "mean20": 3.04
+     "n": 36,
+     "mean20": 3.32
     },
     "inst_sell3_margin_up": {
      "n": 22,
      "mean20": 8.55
     },
     "score_low": {
-     "n": 23,
-     "mean20": 0.53
+     "n": 22,
+     "mean20": 1.17
     }
    }
   },
@@ -1421,7 +1421,7 @@
    "signals": {
     "chg5_up20": {
      "n": 43,
-     "mean20": 9.42
+     "mean20": 9.76
     },
     "up3": {
      "n": 13,
@@ -1448,10 +1448,10 @@
   {
    "code": "00403A",
    "name": "主動統一升級50",
-   "days": 137,
+   "days": 142,
    "signals": {
     "chg5_up20": {
-     "n": 13,
+     "n": 14,
      "mean20": -2.34
     },
     "up3": {
@@ -1459,16 +1459,16 @@
      "mean20": -7.48
     },
     "score50": {
-     "n": 11,
+     "n": 12,
      "mean20": -4.0
     },
     "chg5_dn20": {
      "n": 12,
-     "mean20": -0.43
+     "mean20": -0.93
     },
     "inst_sell3_margin_up": {
      "n": 10,
-     "mean20": -0.65
+     "mean20": -1.25
     },
     "score_low": {
      "n": 6,
@@ -1494,12 +1494,12 @@
      "mean20": 8.05
     },
     "chg5_dn20": {
-     "n": 45,
-     "mean20": 8.95
+     "n": 44,
+     "mean20": 9.04
     },
     "inst_sell3_margin_up": {
      "n": 26,
-     "mean20": 9.52
+     "mean20": 8.62
     },
     "score_low": {
      "n": 27,
@@ -1513,7 +1513,7 @@
    "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 42,
+     "n": 43,
      "mean20": 1.09
     },
     "up3": {
@@ -1521,12 +1521,12 @@
      "mean20": 0.98
     },
     "score50": {
-     "n": 45,
-     "mean20": 1.25
+     "n": 46,
+     "mean20": 1.2
     },
     "chg5_dn20": {
-     "n": 39,
-     "mean20": 1.37
+     "n": 38,
+     "mean20": 1.44
     },
     "inst_sell3_margin_up": {
      "n": 23,
@@ -1541,217 +1541,19 @@
  ],
  "recent": [
   {
-   "code": "3231",
-   "name": "緯創",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3481",
-   "name": "群創",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 14.6,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "6770",
-   "name": "力積電",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 1.7,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "6770",
-   "name": "力積電",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 1.7,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2887",
-   "name": "台新新光金",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2409",
-   "name": "友達",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2409",
-   "name": "友達",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2881",
-   "name": "富邦金",
-   "signal": "chg5_up20",
-   "date": "2026-11-27",
-   "score": 24.5,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "8150",
-   "name": "南茂",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3661",
-   "name": "世芯-KY",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 2.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3661",
-   "name": "世芯-KY",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 2.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 1.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 1.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "8046",
-   "name": "南電",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "signal": "chg5_dn20",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "signal": "score_low",
-   "date": "2026-11-27",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
    "code": "1504",
    "name": "東元",
-   "signal": "score50",
-   "date": "2026-11-26",
-   "score": 58.6,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
    "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 5.3,
+   "date": "2026-12-04",
+   "score": 5.5,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2303",
-   "name": "聯電",
-   "signal": "inst_sell3_margin_up",
-   "date": "2026-11-26",
-   "score": 5.3,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2345",
-   "name": "智邦",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3481",
-   "name": "群創",
-   "signal": "score50",
-   "date": "2026-11-26",
-   "score": 65.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3711",
-   "name": "日月光投控",
-   "signal": "inst_sell3_margin_up",
-   "date": "2026-11-26",
+   "code": "2449",
+   "name": "京元電子",
+   "signal": "score_low",
+   "date": "2026-12-04",
    "score": 0,
    "r5": null,
    "r20": null
@@ -1759,45 +1561,18 @@
   {
    "code": "2408",
    "name": "南亞科",
-   "signal": "chg5_up20",
-   "date": "2026-11-26",
-   "score": 55.1,
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-04",
+   "score": 23.1,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2408",
-   "name": "南亞科",
-   "signal": "score50",
-   "date": "2026-11-26",
-   "score": 55.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2382",
-   "name": "廣達",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 18.3,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 22.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2887",
-   "name": "台新新光金",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 17.3,
+   "code": "2344",
+   "name": "華邦電",
+   "signal": "score_low",
+   "date": "2026-12-04",
+   "score": 0,
    "r5": null,
    "r20": null
   },
@@ -1805,80 +1580,53 @@
    "code": "2881",
    "name": "富邦金",
    "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 3.3,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4967",
-   "name": "十銓",
-   "signal": "chg5_up20",
-   "date": "2026-11-26",
-   "score": 53.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "8150",
-   "name": "南茂",
-   "signal": "chg5_up20",
-   "date": "2026-11-26",
-   "score": 44.9,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2059",
-   "name": "川湖",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
+   "date": "2026-12-04",
    "score": 0,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2059",
-   "name": "川湖",
-   "signal": "score_low",
-   "date": "2026-11-26",
-   "score": 0,
+   "code": "4958",
+   "name": "臻鼎-KY",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-04",
+   "score": 15.8,
    "r5": null,
    "r20": null
   },
   {
-   "code": "8046",
-   "name": "南電",
-   "signal": "chg5_dn20",
-   "date": "2026-11-26",
-   "score": 14.4,
+   "code": "2317",
+   "name": "鴻海",
+   "signal": "up3",
+   "date": "2026-12-03",
+   "score": 64.3,
    "r5": null,
    "r20": null
   },
   {
-   "code": "8299",
-   "name": "群聯",
+   "code": "2317",
+   "name": "鴻海",
    "signal": "score50",
-   "date": "2026-11-26",
-   "score": 50.6,
+   "date": "2026-12-03",
+   "score": 64.3,
    "r5": null,
    "r20": null
   },
   {
    "code": "2357",
    "name": "華碩",
-   "signal": "inst_sell3_margin_up",
-   "date": "2026-11-25",
-   "score": 0,
+   "signal": "up3",
+   "date": "2026-12-03",
+   "score": 48.8,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2356",
-   "name": "英業達",
-   "signal": "inst_sell3_margin_up",
-   "date": "2026-11-25",
-   "score": 0,
+   "code": "2345",
+   "name": "智邦",
+   "signal": "score50",
+   "date": "2026-12-03",
+   "score": 56.9,
    "r5": null,
    "r20": null
   },
@@ -1886,17 +1634,269 @@
    "code": "2449",
    "name": "京元電子",
    "signal": "chg5_up20",
-   "date": "2026-11-25",
-   "score": 25.0,
+   "date": "2026-12-03",
+   "score": 40.2,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2887",
-   "name": "台新新光金",
+   "code": "3260",
+   "name": "威剛",
+   "signal": "chg5_dn20",
+   "date": "2026-12-03",
+   "score": 26.5,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2618",
+   "name": "長榮航",
    "signal": "inst_sell3_margin_up",
-   "date": "2026-11-25",
-   "score": 15.9,
+   "date": "2026-12-03",
+   "score": 31.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "signal": "score50",
+   "date": "2026-12-03",
+   "score": 62.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "signal": "chg5_dn20",
+   "date": "2026-12-03",
+   "score": 33.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "signal": "chg5_dn20",
+   "date": "2026-12-03",
+   "score": 16.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "signal": "chg5_up20",
+   "date": "2026-12-03",
+   "score": 21.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "8150",
+   "name": "南茂",
+   "signal": "chg5_dn20",
+   "date": "2026-12-03",
+   "score": 12.2,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "00403A",
+   "name": "主動統一升級50",
+   "signal": "chg5_up20",
+   "date": "2026-12-03",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "signal": "chg5_up20",
+   "date": "2026-12-02",
+   "score": 47.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3231",
+   "name": "緯創",
+   "signal": "chg5_up20",
+   "date": "2026-12-02",
+   "score": 36.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "signal": "chg5_up20",
+   "date": "2026-12-02",
+   "score": 43.1,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "0050",
+   "name": "元大台灣50",
+   "signal": "up3",
+   "date": "2026-12-02",
+   "score": 54.6,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "0050",
+   "name": "元大台灣50",
+   "signal": "score50",
+   "date": "2026-12-02",
+   "score": 54.6,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "5904",
+   "name": "寶雅*",
+   "signal": "chg5_dn20",
+   "date": "2026-12-02",
+   "score": 13.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "signal": "chg5_dn20",
+   "date": "2026-12-02",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "4967",
+   "name": "十銓",
+   "signal": "chg5_dn20",
+   "date": "2026-12-02",
+   "score": 13.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "4938",
+   "name": "和碩",
+   "signal": "up3",
+   "date": "2026-12-02",
+   "score": 37.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "signal": "chg5_up20",
+   "date": "2026-12-02",
+   "score": 56.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "signal": "score50",
+   "date": "2026-12-02",
+   "score": 56.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "signal": "chg5_up20",
+   "date": "2026-12-02",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "signal": "score50",
+   "date": "2026-12-02",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "signal": "chg5_up20",
+   "date": "2026-12-01",
+   "score": 42.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3231",
+   "name": "緯創",
+   "signal": "score50",
+   "date": "2026-12-01",
+   "score": 56.2,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "1504",
+   "name": "東元",
+   "signal": "chg5_up20",
+   "date": "2026-12-01",
+   "score": 64.6,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "signal": "chg5_up20",
+   "date": "2026-12-01",
+   "score": 30.6,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3260",
+   "name": "威剛",
+   "signal": "chg5_up20",
+   "date": "2026-12-01",
+   "score": 48.4,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2618",
+   "name": "長榮航",
+   "signal": "chg5_dn20",
+   "date": "2026-12-01",
+   "score": 24.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "signal": "chg5_up20",
+   "date": "2026-12-01",
+   "score": 36.5,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "signal": "up3",
+   "date": "2026-12-01",
+   "score": 36.5,
    "r5": null,
    "r20": null
   }

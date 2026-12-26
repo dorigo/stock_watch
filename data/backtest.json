@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T16:06+08:00",
- "start": "2024-11-04",
- "end": "2026-12-18",
+ "generated": "2026-12-26T16:49+08:00",
+ "start": "2024-11-11",
+ "end": "2026-12-24",
  "stocks": 43,
  "horizons": [
   5,
@@ -10,16 +10,16 @@
  "cooldown": 5,
  "baseline": {
   "5": {
-   "n": 21468,
-   "mean": 0.65,
-   "median": 0.11,
-   "win": 50.1
+   "n": 21430,
+   "mean": 0.67,
+   "median": 0.13,
+   "win": 50.3
   },
   "20": {
-   "n": 20823,
-   "mean": 4.1,
-   "median": 1.6,
-   "win": 55.7
+   "n": 20785,
+   "mean": 4.09,
+   "median": 1.59,
+   "win": 55.6
   }
  },
  "signals": [
@@ -30,25 +30,25 @@
    "desc": "籌碼在短時間內明顯轉好（網站的「分數大增」標籤）",
    "stats": {
     "5": {
-     "n": 1689,
-     "mean": 0.71,
+     "n": 1692,
+     "mean": 0.7,
      "median": 0.0,
-     "win": 49.4,
-     "excess": 0.06,
+     "win": 49.3,
+     "excess": 0.03,
      "ci": [
-      -0.32,
-      0.45
+      -0.35,
+      0.42
      ]
     },
     "20": {
-     "n": 1643,
-     "mean": 4.53,
-     "median": 1.63,
+     "n": 1638,
+     "mean": 4.56,
+     "median": 1.65,
      "win": 56.1,
-     "excess": 0.43,
+     "excess": 0.46,
      "ci": [
-      -0.42,
-      1.32
+      -0.4,
+      1.33
      ]
     }
    }
@@ -60,25 +60,25 @@
    "desc": "買盤持續聚集（網站的「分數連升」標籤）",
    "stats": {
     "5": {
-     "n": 534,
-     "mean": 0.31,
-     "median": 0.11,
-     "win": 50.2,
-     "excess": -0.34,
+     "n": 538,
+     "mean": 0.25,
+     "median": 0.05,
+     "win": 50.0,
+     "excess": -0.42,
      "ci": [
-      -1.05,
-      0.35
+      -1.11,
+      0.24
      ]
     },
     "20": {
-     "n": 521,
-     "mean": 5.04,
-     "median": 2.24,
-     "win": 58.7,
-     "excess": 0.94,
+     "n": 522,
+     "mean": 5.07,
+     "median": 2.27,
+     "win": 59.0,
+     "excess": 0.98,
      "ci": [
-      -0.71,
-      2.63
+      -0.54,
+      2.52
      ]
     }
    }
@@ -90,25 +90,25 @@
    "desc": "多項籌碼訊號同時偏多",
    "stats": {
     "5": {
-     "n": 1276,
-     "mean": 0.82,
+     "n": 1274,
+     "mean": 0.86,
      "median": 0.0,
-     "win": 49.1,
-     "excess": 0.17,
+     "win": 49.5,
+     "excess": 0.18,
      "ci": [
-      -0.25,
-      0.57
+      -0.24,
+      0.62
      ]
     },
     "20": {
-     "n": 1251,
+     "n": 1246,
      "mean": 5.23,
-     "median": 2.16,
-     "win": 58.1,
-     "excess": 1.12,
+     "median": 2.18,
+     "win": 58.0,
+     "excess": 1.13,
      "ci": [
-      0.12,
-      2.1
+      0.15,
+      2.13
      ]
     }
    }
@@ -120,24 +120,24 @@
    "desc": "籌碼在短時間內明顯轉壞（網站的「分數大減」標籤）",
    "stats": {
     "5": {
-     "n": 1720,
+     "n": 1712,
      "mean": 0.95,
-     "median": 0.42,
-     "win": 53.1,
-     "excess": 0.3,
+     "median": 0.4,
+     "win": 53.0,
+     "excess": 0.28,
      "ci": [
-      -0.07,
-      0.69
+      -0.09,
+      0.66
      ]
     },
     "20": {
-     "n": 1664,
-     "mean": 4.34,
-     "median": 1.94,
-     "win": 56.4,
-     "excess": 0.24,
+     "n": 1665,
+     "mean": 4.3,
+     "median": 1.95,
+     "win": 56.5,
+     "excess": 0.2,
      "ci": [
-      -0.55,
+      -0.57,
       1.04
      ]
     }
@@ -150,25 +150,25 @@
    "desc": "「法人在撤、散戶在接」的組合",
    "stats": {
     "5": {
-     "n": 1127,
-     "mean": 0.67,
-     "median": 0.28,
-     "win": 51.7,
-     "excess": 0.02,
+     "n": 1114,
+     "mean": 0.65,
+     "median": 0.23,
+     "win": 51.3,
+     "excess": -0.02,
      "ci": [
-      -0.43,
-      0.46
+      -0.46,
+      0.42
      ]
     },
     "20": {
-     "n": 1096,
-     "mean": 3.11,
-     "median": 1.08,
-     "win": 53.6,
-     "excess": -1.0,
+     "n": 1090,
+     "mean": 3.13,
+     "median": 1.12,
+     "win": 53.8,
+     "excess": -0.96,
      "ci": [
       -1.97,
-      -0.02
+      -0.0
      ]
     }
    }
@@ -180,25 +180,25 @@
    "desc": "原本有買盤，突然完全消失",
    "stats": {
     "5": {
-     "n": 1146,
+     "n": 1142,
      "mean": 0.9,
-     "median": 0.53,
-     "win": 53.5,
-     "excess": 0.25,
+     "median": 0.51,
+     "win": 53.3,
+     "excess": 0.23,
      "ci": [
-      -0.17,
-      0.71
+      -0.2,
+      0.69
      ]
     },
     "20": {
-     "n": 1106,
-     "mean": 4.01,
-     "median": 1.92,
-     "win": 56.8,
-     "excess": -0.09,
+     "n": 1101,
+     "mean": 4.09,
+     "median": 1.99,
+     "win": 57.1,
+     "excess": -0.01,
      "ci": [
-      -1.0,
-      0.88
+      -0.98,
+      0.94
      ]
     }
    }
@@ -208,14 +208,14 @@
   {
    "code": "2330",
    "name": "台積電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 39,
-     "mean20": 3.42
+     "mean20": 3.54
     },
     "up3": {
-     "n": 9,
+     "n": 10,
      "mean20": 6.87
     },
     "score50": {
@@ -239,10 +239,10 @@
   {
    "code": "2317",
    "name": "鴻海",
-   "days": 512,
+   "days": 511,
    "signals": {
     "chg5_up20": {
-     "n": 38,
+     "n": 39,
      "mean20": 2.12
     },
     "up3": {
@@ -254,34 +254,34 @@
      "mean20": 3.57
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 1.25
+     "n": 41,
+     "mean20": 1.54
     },
     "inst_sell3_margin_up": {
-     "n": 25,
-     "mean20": -3.69
+     "n": 24,
+     "mean20": -3.38
     },
     "score_low": {
-     "n": 20,
-     "mean20": -2.62
+     "n": 19,
+     "mean20": -2.17
     }
    }
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 36,
-     "mean20": 3.08
+     "mean20": 3.06
     },
     "up3": {
      "n": 11,
      "mean20": 4.69
     },
     "score50": {
-     "n": 26,
+     "n": 27,
      "mean20": 5.57
     },
     "chg5_dn20": {
@@ -290,7 +290,7 @@
     },
     "inst_sell3_margin_up": {
      "n": 36,
-     "mean20": 6.12
+     "mean20": 5.8
     },
     "score_low": {
      "n": 28,
@@ -301,58 +301,58 @@
   {
    "code": "3231",
    "name": "緯創",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 45,
-     "mean20": 1.77
+     "n": 46,
+     "mean20": 1.6
     },
     "up3": {
      "n": 14,
      "mean20": 0.66
     },
     "score50": {
-     "n": 34,
-     "mean20": 1.0
+     "n": 33,
+     "mean20": 1.06
     },
     "chg5_dn20": {
-     "n": 40,
-     "mean20": 2.07
+     "n": 39,
+     "mean20": 2.28
     },
     "inst_sell3_margin_up": {
-     "n": 27,
-     "mean20": -0.98
+     "n": 26,
+     "mean20": -0.73
     },
     "score_low": {
-     "n": 27,
-     "mean20": -0.25
+     "n": 26,
+     "mean20": -0.02
     }
    }
   },
   {
    "code": "2357",
    "name": "華碩",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 38,
-     "mean20": 2.92
+     "n": 37,
+     "mean20": 3.05
     },
     "up3": {
      "n": 12,
      "mean20": -1.23
     },
     "score50": {
-     "n": 37,
-     "mean20": 1.39
+     "n": 36,
+     "mean20": 1.46
     },
     "chg5_dn20": {
      "n": 41,
-     "mean20": 1.53
+     "mean20": 1.62
     },
     "inst_sell3_margin_up": {
      "n": 23,
-     "mean20": 2.74
+     "mean20": 2.65
     },
     "score_low": {
      "n": 23,
@@ -363,14 +363,14 @@
   {
    "code": "0050",
    "name": "元大台灣50",
-   "days": 508,
+   "days": 507,
    "signals": {
     "chg5_up20": {
-     "n": 37,
+     "n": 38,
      "mean20": 2.62
     },
     "up3": {
-     "n": 10,
+     "n": 11,
      "mean20": 6.04
     },
     "score50": {
@@ -383,7 +383,7 @@
     },
     "inst_sell3_margin_up": {
      "n": 50,
-     "mean20": 2.12
+     "mean20": 2.11
     },
     "score_low": {
      "n": 20,
@@ -394,7 +394,7 @@
   {
    "code": "5904",
    "name": "寶雅*",
-   "days": 506,
+   "days": 505,
    "signals": {
     "chg5_up20": {
      "n": 36,
@@ -410,11 +410,11 @@
     },
     "chg5_dn20": {
      "n": 38,
-     "mean20": 1.74
+     "mean20": 1.24
     },
     "inst_sell3_margin_up": {
      "n": 31,
-     "mean20": 2.54
+     "mean20": 2.64
     },
     "score_low": {
      "n": 23,
@@ -425,23 +425,23 @@
   {
    "code": "1504",
    "name": "東元",
-   "days": 512,
+   "days": 511,
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 1.53
+     "mean20": 1.62
     },
     "up3": {
      "n": 18,
-     "mean20": -1.85
+     "mean20": -1.58
     },
     "score50": {
      "n": 30,
-     "mean20": 0.64
+     "mean20": 0.67
     },
     "chg5_dn20": {
      "n": 41,
-     "mean20": 0.41
+     "mean20": 0.58
     },
     "inst_sell3_margin_up": {
      "n": 24,
@@ -456,7 +456,7 @@
   {
    "code": "2303",
    "name": "聯電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 42,
@@ -471,15 +471,15 @@
      "mean20": 9.13
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 6.77
+     "n": 44,
+     "mean20": 6.44
     },
     "inst_sell3_margin_up": {
      "n": 21,
-     "mean20": 1.34
+     "mean20": 1.28
     },
     "score_low": {
-     "n": 18,
+     "n": 19,
      "mean20": 9.92
     }
    }
@@ -487,73 +487,73 @@
   {
    "code": "2345",
    "name": "智邦",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 39,
      "mean20": 7.02
     },
     "up3": {
-     "n": 9,
-     "mean20": 9.65
+     "n": 8,
+     "mean20": 8.45
     },
     "score50": {
-     "n": 24,
-     "mean20": 4.63
+     "n": 23,
+     "mean20": 3.93
     },
     "chg5_dn20": {
-     "n": 37,
-     "mean20": 8.33
+     "n": 38,
+     "mean20": 8.11
     },
     "inst_sell3_margin_up": {
-     "n": 30,
+     "n": 31,
      "mean20": 0.24
     },
     "score_low": {
-     "n": 28,
-     "mean20": 6.82
+     "n": 29,
+     "mean20": 7.0
     }
    }
   },
   {
    "code": "2356",
    "name": "英業達",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 43,
-     "mean20": -1.16
+     "n": 44,
+     "mean20": -1.23
     },
     "up3": {
      "n": 13,
      "mean20": -4.26
     },
     "score50": {
-     "n": 37,
-     "mean20": 2.24
+     "n": 36,
+     "mean20": 2.37
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 1.2
+     "n": 42,
+     "mean20": 1.26
     },
     "inst_sell3_margin_up": {
-     "n": 25,
-     "mean20": 0.79
+     "n": 24,
+     "mean20": 0.81
     },
     "score_low": {
-     "n": 31,
-     "mean20": -3.54
+     "n": 30,
+     "mean20": -3.63
     }
    }
   },
   {
    "code": "2449",
    "name": "京元電子",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 1.79
+     "mean20": 1.46
     },
     "up3": {
      "n": 11,
@@ -565,14 +565,14 @@
     },
     "chg5_dn20": {
      "n": 39,
-     "mean20": 1.97
+     "mean20": 2.32
     },
     "inst_sell3_margin_up": {
-     "n": 30,
+     "n": 31,
      "mean20": -0.91
     },
     "score_low": {
-     "n": 27,
+     "n": 28,
      "mean20": 3.46
     }
    }
@@ -580,10 +580,10 @@
   {
    "code": "3481",
    "name": "群創",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 43,
+     "n": 44,
      "mean20": 4.87
     },
     "up3": {
@@ -591,43 +591,43 @@
      "mean20": 10.77
     },
     "score50": {
-     "n": 25,
-     "mean20": 7.34
+     "n": 26,
+     "mean20": 6.77
     },
     "chg5_dn20": {
      "n": 42,
-     "mean20": 1.02
+     "mean20": 1.07
     },
     "inst_sell3_margin_up": {
-     "n": 24,
-     "mean20": 11.25
+     "n": 23,
+     "mean20": 11.5
     },
     "score_low": {
-     "n": 31,
-     "mean20": 4.87
+     "n": 30,
+     "mean20": 5.08
     }
    }
   },
   {
    "code": "3260",
    "name": "威剛",
-   "days": 512,
+   "days": 511,
    "signals": {
     "chg5_up20": {
-     "n": 40,
-     "mean20": 3.99
+     "n": 39,
+     "mean20": 4.93
     },
     "up3": {
-     "n": 15,
-     "mean20": -1.05
+     "n": 16,
+     "mean20": 0.37
     },
     "score50": {
-     "n": 31,
+     "n": 32,
      "mean20": 8.32
     },
     "chg5_dn20": {
      "n": 40,
-     "mean20": 1.23
+     "mean20": 2.17
     },
     "inst_sell3_margin_up": {
      "n": 26,
@@ -635,14 +635,14 @@
     },
     "score_low": {
      "n": 22,
-     "mean20": 2.74
+     "mean20": 4.34
     }
    }
   },
   {
    "code": "0056",
    "name": "元大高股息",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 28,
@@ -661,8 +661,8 @@
      "mean20": 3.07
     },
     "inst_sell3_margin_up": {
-     "n": 42,
-     "mean20": -1.29
+     "n": 41,
+     "mean20": -1.31
     },
     "score_low": {
      "n": 19,
@@ -673,7 +673,7 @@
   {
    "code": "2618",
    "name": "長榮航",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 36,
@@ -684,15 +684,15 @@
      "mean20": -1.46
     },
     "score50": {
-     "n": 40,
-     "mean20": -0.3
+     "n": 39,
+     "mean20": -0.86
     },
     "chg5_dn20": {
      "n": 41,
-     "mean20": 1.3
+     "mean20": 1.34
     },
     "inst_sell3_margin_up": {
-     "n": 23,
+     "n": 24,
      "mean20": 1.24
     },
     "score_low": {
@@ -704,11 +704,11 @@
   {
    "code": "3711",
    "name": "日月光投控",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 36,
-     "mean20": 5.39
+     "mean20": 5.5
     },
     "up3": {
      "n": 13,
@@ -720,14 +720,14 @@
     },
     "chg5_dn20": {
      "n": 36,
-     "mean20": 5.15
+     "mean20": 5.19
     },
     "inst_sell3_margin_up": {
-     "n": 27,
-     "mean20": 7.53
+     "n": 26,
+     "mean20": 7.41
     },
     "score_low": {
-     "n": 22,
+     "n": 23,
      "mean20": 6.2
     }
    }
@@ -735,15 +735,15 @@
   {
    "code": "6770",
    "name": "力積電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 49,
-     "mean20": 5.9
+     "n": 48,
+     "mean20": 6.37
     },
     "up3": {
-     "n": 14,
-     "mean20": 4.65
+     "n": 13,
+     "mean20": 6.26
     },
     "score50": {
      "n": 33,
@@ -754,11 +754,11 @@
      "mean20": 5.48
     },
     "inst_sell3_margin_up": {
-     "n": 20,
-     "mean20": -2.43
+     "n": 19,
+     "mean20": -1.98
     },
     "score_low": {
-     "n": 38,
+     "n": 39,
      "mean20": 2.87
     }
    }
@@ -766,11 +766,11 @@
   {
    "code": "2408",
    "name": "南亞科",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 15.09
+     "mean20": 14.3
     },
     "up3": {
      "n": 14,
@@ -778,26 +778,26 @@
     },
     "score50": {
      "n": 21,
-     "mean20": 19.43
+     "mean20": 17.9
     },
     "chg5_dn20": {
-     "n": 44,
-     "mean20": 8.78
+     "n": 43,
+     "mean20": 9.56
     },
     "inst_sell3_margin_up": {
-     "n": 24,
+     "n": 25,
      "mean20": 12.62
     },
     "score_low": {
-     "n": 31,
-     "mean20": 5.57
+     "n": 30,
+     "mean20": 6.56
     }
    }
   },
   {
    "code": "2382",
    "name": "廣達",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 40,
@@ -808,73 +808,73 @@
      "mean20": -4.05
     },
     "score50": {
-     "n": 41,
+     "n": 42,
      "mean20": -0.79
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 1.58
+     "n": 41,
+     "mean20": 1.89
     },
     "inst_sell3_margin_up": {
      "n": 28,
-     "mean20": 1.18
+     "mean20": 1.12
     },
     "score_low": {
-     "n": 27,
-     "mean20": 0.98
+     "n": 26,
+     "mean20": 1.46
     }
    }
   },
   {
    "code": "3008",
    "name": "大立光",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 43,
-     "mean20": 0.98
+     "n": 42,
+     "mean20": 0.82
     },
     "up3": {
      "n": 10,
      "mean20": -0.42
     },
     "score50": {
-     "n": 27,
-     "mean20": 5.64
+     "n": 26,
+     "mean20": 5.63
     },
     "chg5_dn20": {
-     "n": 42,
-     "mean20": 4.6
+     "n": 41,
+     "mean20": 4.02
     },
     "inst_sell3_margin_up": {
      "n": 27,
      "mean20": 4.53
     },
     "score_low": {
-     "n": 34,
-     "mean20": 3.72
+     "n": 33,
+     "mean20": 3.49
     }
    }
   },
   {
    "code": "2344",
    "name": "華邦電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 40,
-     "mean20": 12.02
+     "n": 39,
+     "mean20": 12.68
     },
     "up3": {
      "n": 15,
      "mean20": 17.42
     },
     "score50": {
-     "n": 31,
-     "mean20": 12.27
+     "n": 30,
+     "mean20": 13.25
     },
     "chg5_dn20": {
-     "n": 39,
+     "n": 40,
      "mean20": 10.96
     },
     "inst_sell3_margin_up": {
@@ -890,42 +890,42 @@
   {
    "code": "3017",
    "name": "奇鋐",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 5.84
+     "mean20": 5.57
     },
     "up3": {
-     "n": 15,
+     "n": 16,
      "mean20": 11.01
     },
     "score50": {
-     "n": 32,
+     "n": 33,
      "mean20": 12.57
     },
     "chg5_dn20": {
-     "n": 49,
-     "mean20": 9.94
+     "n": 48,
+     "mean20": 10.18
     },
     "inst_sell3_margin_up": {
      "n": 21,
      "mean20": 10.28
     },
     "score_low": {
-     "n": 26,
-     "mean20": 5.28
+     "n": 25,
+     "mean20": 5.55
     }
    }
   },
   {
    "code": "2887",
    "name": "台新新光金",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 46,
-     "mean20": 3.14
+     "mean20": 3.09
     },
     "up3": {
      "n": 16,
@@ -936,12 +936,12 @@
      "mean20": 3.56
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 3.57
+     "n": 44,
+     "mean20": 3.3
     },
     "inst_sell3_margin_up": {
      "n": 24,
-     "mean20": 5.54
+     "mean20": 4.92
     },
     "score_low": {
      "n": 28,
@@ -952,11 +952,11 @@
   {
    "code": "2409",
    "name": "友達",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 37,
-     "mean20": 0.45
+     "n": 36,
+     "mean20": 0.59
     },
     "up3": {
      "n": 11,
@@ -967,7 +967,7 @@
      "mean20": 3.25
     },
     "chg5_dn20": {
-     "n": 42,
+     "n": 43,
      "mean20": 1.34
     },
     "inst_sell3_margin_up": {
@@ -975,7 +975,7 @@
      "mean20": 3.87
     },
     "score_low": {
-     "n": 31,
+     "n": 32,
      "mean20": -1.47
     }
    }
@@ -983,7 +983,7 @@
   {
    "code": "2881",
    "name": "富邦金",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 45,
@@ -998,15 +998,15 @@
      "mean20": 2.69
     },
     "chg5_dn20": {
-     "n": 46,
-     "mean20": 2.18
+     "n": 47,
+     "mean20": 1.92
     },
     "inst_sell3_margin_up": {
-     "n": 26,
+     "n": 27,
      "mean20": 2.92
     },
     "score_low": {
-     "n": 26,
+     "n": 27,
      "mean20": 3.88
     }
    }
@@ -1014,11 +1014,11 @@
   {
    "code": "4967",
    "name": "十銓",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 46,
-     "mean20": 2.81
+     "mean20": 2.51
     },
     "up3": {
      "n": 18,
@@ -1029,15 +1029,15 @@
      "mean20": 3.11
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 4.7
+     "n": 44,
+     "mean20": 4.32
     },
     "inst_sell3_margin_up": {
-     "n": 16,
+     "n": 17,
      "mean20": 12.29
     },
     "score_low": {
-     "n": 34,
+     "n": 35,
      "mean20": 4.48
     }
    }
@@ -1045,11 +1045,11 @@
   {
    "code": "1301",
    "name": "台塑",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 41,
-     "mean20": 1.21
+     "n": 40,
+     "mean20": 1.79
     },
     "up3": {
      "n": 13,
@@ -1065,7 +1065,7 @@
     },
     "inst_sell3_margin_up": {
      "n": 28,
-     "mean20": 6.79
+     "mean20": 6.89
     },
     "score_low": {
      "n": 32,
@@ -1076,7 +1076,7 @@
   {
    "code": "2308",
    "name": "台達電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 36,
@@ -1087,27 +1087,27 @@
      "mean20": 10.49
     },
     "score50": {
-     "n": 31,
-     "mean20": 8.53
+     "n": 30,
+     "mean20": 8.78
     },
     "chg5_dn20": {
-     "n": 39,
-     "mean20": 5.03
+     "n": 38,
+     "mean20": 4.88
     },
     "inst_sell3_margin_up": {
      "n": 30,
-     "mean20": 2.07
+     "mean20": 2.02
     },
     "score_low": {
-     "n": 23,
-     "mean20": 5.52
+     "n": 22,
+     "mean20": 5.29
     }
    }
   },
   {
    "code": "3037",
    "name": "欣興",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 36,
@@ -1118,12 +1118,12 @@
      "mean20": 7.9
     },
     "score50": {
-     "n": 30,
-     "mean20": 9.36
+     "n": 29,
+     "mean20": 10.11
     },
     "chg5_dn20": {
      "n": 38,
-     "mean20": 13.68
+     "mean20": 14.44
     },
     "inst_sell3_margin_up": {
      "n": 27,
@@ -1131,18 +1131,18 @@
     },
     "score_low": {
      "n": 26,
-     "mean20": 15.7
+     "mean20": 16.79
     }
    }
   },
   {
    "code": "8150",
    "name": "南茂",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 38,
-     "mean20": 7.69
+     "mean20": 7.03
     },
     "up3": {
      "n": 10,
@@ -1157,8 +1157,8 @@
      "mean20": 4.62
     },
     "inst_sell3_margin_up": {
-     "n": 31,
-     "mean20": -0.02
+     "n": 30,
+     "mean20": 0.04
     },
     "score_low": {
      "n": 32,
@@ -1169,11 +1169,11 @@
   {
    "code": "3661",
    "name": "世芯-KY",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 39,
-     "mean20": 6.85
+     "n": 38,
+     "mean20": 6.24
     },
     "up3": {
      "n": 10,
@@ -1185,7 +1185,7 @@
     },
     "chg5_dn20": {
      "n": 35,
-     "mean20": 5.79
+     "mean20": 4.99
     },
     "inst_sell3_margin_up": {
      "n": 30,
@@ -1200,7 +1200,7 @@
   {
    "code": "4938",
    "name": "和碩",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 32,
@@ -1219,8 +1219,8 @@
      "mean20": 0.53
     },
     "inst_sell3_margin_up": {
-     "n": 36,
-     "mean20": -0.12
+     "n": 35,
+     "mean20": -0.18
     },
     "score_low": {
      "n": 20,
@@ -1231,11 +1231,11 @@
   {
    "code": "6505",
    "name": "台塑化",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 45,
-     "mean20": 4.83
+     "mean20": 5.36
     },
     "up3": {
      "n": 14,
@@ -1247,22 +1247,22 @@
     },
     "chg5_dn20": {
      "n": 45,
-     "mean20": 3.05
+     "mean20": 2.56
     },
     "inst_sell3_margin_up": {
-     "n": 20,
-     "mean20": 2.21
+     "n": 19,
+     "mean20": 2.97
     },
     "score_low": {
      "n": 34,
-     "mean20": 4.45
+     "mean20": 4.1
     }
    }
   },
   {
    "code": "3443",
    "name": "創意",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 41,
@@ -1274,11 +1274,11 @@
     },
     "score50": {
      "n": 23,
-     "mean20": 8.34
+     "mean20": 8.68
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 4.93
+     "n": 42,
+     "mean20": 4.9
     },
     "inst_sell3_margin_up": {
      "n": 20,
@@ -1293,11 +1293,11 @@
   {
    "code": "1409",
    "name": "新纖",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 44,
-     "mean20": 4.16
+     "n": 45,
+     "mean20": 4.05
     },
     "up3": {
      "n": 9,
@@ -1313,10 +1313,10 @@
     },
     "inst_sell3_margin_up": {
      "n": 14,
-     "mean20": -0.29
+     "mean20": 0.28
     },
     "score_low": {
-     "n": 32,
+     "n": 33,
      "mean20": 1.19
     }
    }
@@ -1324,11 +1324,11 @@
   {
    "code": "2059",
    "name": "川湖",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 45,
-     "mean20": 9.61
+     "n": 44,
+     "mean20": 9.82
     },
     "up3": {
      "n": 16,
@@ -1339,27 +1339,27 @@
      "mean20": 9.26
     },
     "chg5_dn20": {
-     "n": 40,
-     "mean20": 6.26
+     "n": 41,
+     "mean20": 5.51
     },
     "inst_sell3_margin_up": {
      "n": 20,
-     "mean20": 5.26
+     "mean20": 3.69
     },
     "score_low": {
      "n": 30,
-     "mean20": 11.67
+     "mean20": 10.49
     }
    }
   },
   {
    "code": "8046",
    "name": "南電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 44,
-     "mean20": 12.19
+     "mean20": 12.33
     },
     "up3": {
      "n": 18,
@@ -1370,15 +1370,15 @@
      "mean20": 15.27
     },
     "chg5_dn20": {
-     "n": 43,
-     "mean20": 11.43
+     "n": 44,
+     "mean20": 10.23
     },
     "inst_sell3_margin_up": {
      "n": 23,
-     "mean20": 6.58
+     "mean20": 7.45
     },
     "score_low": {
-     "n": 40,
+     "n": 41,
      "mean20": 9.34
     }
    }
@@ -1386,19 +1386,19 @@
   {
    "code": "8299",
    "name": "群聯",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 39,
-     "mean20": 5.46
+     "mean20": 5.29
     },
     "up3": {
      "n": 13,
-     "mean20": -0.28
+     "mean20": -0.75
     },
     "score50": {
-     "n": 26,
-     "mean20": 5.44
+     "n": 27,
+     "mean20": 5.18
     },
     "chg5_dn20": {
      "n": 36,
@@ -1417,11 +1417,11 @@
   {
    "code": "1303",
    "name": "南亞",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
-     "n": 42,
-     "mean20": 9.43
+     "n": 41,
+     "mean20": 10.13
     },
     "up3": {
      "n": 12,
@@ -1448,11 +1448,11 @@
   {
    "code": "00403A",
    "name": "主動統一升級50",
-   "days": 152,
+   "days": 156,
    "signals": {
     "chg5_up20": {
      "n": 15,
-     "mean20": -3.41
+     "mean20": -3.74
     },
     "up3": {
      "n": 6,
@@ -1471,7 +1471,7 @@
      "mean20": -1.75
     },
     "score_low": {
-     "n": 7,
+     "n": 8,
      "mean20": -5.09
     }
    }
@@ -1479,11 +1479,11 @@
   {
    "code": "4958",
    "name": "臻鼎-KY",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 42,
-     "mean20": 5.29
+     "mean20": 5.38
     },
     "up3": {
      "n": 9,
@@ -1494,7 +1494,7 @@
      "mean20": 7.61
     },
     "chg5_dn20": {
-     "n": 45,
+     "n": 46,
      "mean20": 8.24
     },
     "inst_sell3_margin_up": {
@@ -1510,27 +1510,27 @@
   {
    "code": "2412",
    "name": "中華電",
-   "days": 513,
+   "days": 512,
    "signals": {
     "chg5_up20": {
      "n": 44,
-     "mean20": 1.1
+     "mean20": 1.24
     },
     "up3": {
-     "n": 19,
-     "mean20": 0.98
+     "n": 20,
+     "mean20": 1.27
     },
     "score50": {
-     "n": 47,
-     "mean20": 1.21
+     "n": 48,
+     "mean20": 1.31
     },
     "chg5_dn20": {
-     "n": 39,
+     "n": 40,
      "mean20": 1.54
     },
     "inst_sell3_margin_up": {
-     "n": 22,
-     "mean20": 1.06
+     "n": 21,
+     "mean20": 1.09
     },
     "score_low": {
      "n": 23,
@@ -1541,163 +1541,19 @@
  ],
  "recent": [
   {
-   "code": "2317",
-   "name": "鴻海",
-   "signal": "up3",
-   "date": "2026-12-18",
-   "score": 64.8,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
-   "signal": "chg5_up20",
-   "date": "2026-12-18",
-   "score": 35.7,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
-   "signal": "up3",
-   "date": "2026-12-18",
-   "score": 35.7,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "1504",
-   "name": "東元",
-   "signal": "up3",
-   "date": "2026-12-18",
-   "score": 56.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "1504",
-   "name": "東元",
-   "signal": "score50",
-   "date": "2026-12-18",
-   "score": 56.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3260",
-   "name": "威剛",
-   "signal": "chg5_up20",
-   "date": "2026-12-18",
-   "score": 73.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "signal": "chg5_dn20",
-   "date": "2026-12-18",
-   "score": 2.2,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "signal": "score_low",
-   "date": "2026-12-18",
-   "score": 2.2,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2344",
-   "name": "華邦電",
-   "signal": "score_low",
-   "date": "2026-12-18",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3017",
-   "name": "奇鋐",
-   "signal": "chg5_up20",
-   "date": "2026-12-18",
-   "score": 20.2,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "signal": "chg5_up20",
-   "date": "2026-12-18",
-   "score": 35.4,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "signal": "up3",
-   "date": "2026-12-18",
-   "score": 35.4,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "signal": "up3",
-   "date": "2026-12-18",
-   "score": 64.8,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "signal": "score50",
-   "date": "2026-12-18",
-   "score": 64.8,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3443",
-   "name": "創意",
-   "signal": "chg5_up20",
-   "date": "2026-12-18",
-   "score": 30.5,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "signal": "score_low",
-   "date": "2026-12-18",
-   "score": 0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "signal": "score50",
-   "date": "2026-12-17",
-   "score": 59.8,
-   "r5": null,
-   "r20": null
-  },
-  {
    "code": "3231",
    "name": "緯創",
-   "signal": "score_low",
-   "date": "2026-12-17",
+   "signal": "chg5_up20",
+   "date": "2026-12-24",
+   "score": 29.8,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-24",
    "score": 0,
    "r5": null,
    "r20": null
@@ -1705,98 +1561,35 @@
   {
    "code": "2345",
    "name": "智邦",
-   "signal": "chg5_up20",
-   "date": "2026-12-17",
-   "score": 37.4,
+   "signal": "chg5_dn20",
+   "date": "2026-12-24",
+   "score": 12.9,
    "r5": null,
    "r20": null
   },
   {
    "code": "2449",
    "name": "京元電子",
-   "signal": "chg5_up20",
-   "date": "2026-12-17",
-   "score": 30.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3481",
-   "name": "群創",
-   "signal": "score_low",
-   "date": "2026-12-17",
-   "score": 0.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2344",
-   "name": "華邦電",
-   "signal": "chg5_up20",
-   "date": "2026-12-17",
-   "score": 47.5,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2344",
-   "name": "華邦電",
-   "signal": "up3",
-   "date": "2026-12-17",
-   "score": 47.5,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "signal": "chg5_up20",
-   "date": "2026-12-17",
-   "score": 35.4,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "1409",
-   "name": "新纖",
    "signal": "chg5_dn20",
-   "date": "2026-12-17",
-   "score": 7.1,
+   "date": "2026-12-24",
+   "score": 0,
    "r5": null,
    "r20": null
   },
   {
-   "code": "00403A",
-   "name": "主動統一升級50",
-   "signal": "chg5_up20",
-   "date": "2026-12-17",
-   "score": 31.2,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3231",
-   "name": "緯創",
-   "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 31.0,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "2357",
-   "name": "華碩",
-   "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 64.1,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "0050",
-   "name": "元大台灣50",
+   "code": "2449",
+   "name": "京元電子",
    "signal": "inst_sell3_margin_up",
-   "date": "2026-12-16",
+   "date": "2026-12-24",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "signal": "score_low",
+   "date": "2026-12-24",
    "score": 0,
    "r5": null,
    "r20": null
@@ -1805,17 +1598,8 @@
    "code": "3481",
    "name": "群創",
    "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 47.8,
-   "r5": null,
-   "r20": null
-  },
-  {
-   "code": "3481",
-   "name": "群創",
-   "signal": "up3",
-   "date": "2026-12-16",
-   "score": 47.8,
+   "date": "2026-12-24",
+   "score": 29.7,
    "r5": null,
    "r20": null
   },
@@ -1823,16 +1607,16 @@
    "code": "3260",
    "name": "威剛",
    "signal": "score50",
-   "date": "2026-12-16",
-   "score": 60.0,
+   "date": "2026-12-24",
+   "score": 61.6,
    "r5": null,
    "r20": null
   },
   {
-   "code": "0056",
-   "name": "元大高股息",
+   "code": "2618",
+   "name": "長榮航",
    "signal": "inst_sell3_margin_up",
-   "date": "2026-12-16",
+   "date": "2026-12-24",
    "score": 0,
    "r5": null,
    "r20": null
@@ -1840,9 +1624,18 @@
   {
    "code": "6770",
    "name": "力積電",
-   "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 25.0,
+   "signal": "score_low",
+   "date": "2026-12-24",
+   "score": 0.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-24",
+   "score": 0,
    "r5": null,
    "r20": null
   },
@@ -1850,53 +1643,260 @@
    "code": "2382",
    "name": "廣達",
    "signal": "score50",
-   "date": "2026-12-16",
-   "score": 69.4,
+   "date": "2026-12-24",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "signal": "chg5_dn20",
+   "date": "2026-12-24",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "signal": "up3",
+   "date": "2026-12-24",
+   "score": 64.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "signal": "score50",
+   "date": "2026-12-24",
+   "score": 64.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2881",
+   "name": "富邦金",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-24",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "4967",
+   "name": "十銓",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-24",
+   "score": 1.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "4967",
+   "name": "十銓",
+   "signal": "score_low",
+   "date": "2026-12-24",
+   "score": 1.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "signal": "chg5_dn20",
+   "date": "2026-12-24",
+   "score": 3.1,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "1409",
+   "name": "新纖",
+   "signal": "score_low",
+   "date": "2026-12-24",
+   "score": 1.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "8299",
+   "name": "群聯",
+   "signal": "chg5_up20",
+   "date": "2026-12-24",
+   "score": 48.3,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "signal": "chg5_dn20",
+   "date": "2026-12-24",
+   "score": 29.1,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "signal": "chg5_dn20",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3481",
+   "name": "群創",
+   "signal": "chg5_dn20",
+   "date": "2026-12-23",
+   "score": 8.9,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 2.4,
    "r5": null,
    "r20": null
   },
   {
    "code": "2887",
    "name": "台新新光金",
-   "signal": "up3",
-   "date": "2026-12-16",
-   "score": 43.1,
+   "signal": "chg5_dn20",
+   "date": "2026-12-23",
+   "score": 14.0,
    "r5": null,
    "r20": null
   },
   {
    "code": "2409",
    "name": "友達",
-   "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 49.6,
+   "signal": "chg5_dn20",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2409",
+   "name": "友達",
+   "signal": "inst_sell3_margin_up",
+   "date": "2026-12-23",
+   "score": 0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2409",
+   "name": "友達",
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 0,
    "r5": null,
    "r20": null
   },
   {
    "code": "2881",
    "name": "富邦金",
-   "signal": "chg5_up20",
-   "date": "2026-12-16",
-   "score": 51.4,
+   "signal": "chg5_dn20",
+   "date": "2026-12-23",
+   "score": 0,
    "r5": null,
    "r20": null
   },
   {
    "code": "2881",
    "name": "富邦金",
-   "signal": "up3",
-   "date": "2026-12-16",
-   "score": 51.4,
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 0,
    "r5": null,
    "r20": null
   },
   {
-   "code": "2881",
-   "name": "富邦金",
+   "code": "3443",
+   "name": "創意",
    "signal": "score50",
-   "date": "2026-12-16",
-   "score": 51.4,
+   "date": "2026-12-23",
+   "score": 51.2,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "00403A",
+   "name": "主動統一升級50",
+   "signal": "score_low",
+   "date": "2026-12-23",
+   "score": 4.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "signal": "chg5_up20",
+   "date": "2026-12-23",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "signal": "up3",
+   "date": "2026-12-23",
+   "score": 75.0,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "signal": "chg5_up20",
+   "date": "2026-12-22",
+   "score": 52.7,
+   "r5": null,
+   "r20": null
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "signal": "chg5_dn20",
+   "date": "2026-12-22",
+   "score": 27.3,
    "r5": null,
    "r20": null
   }

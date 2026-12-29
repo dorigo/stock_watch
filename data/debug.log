@@ -1,4 +1,4 @@
-執行時間 2026-12-29T17:23:40+08:00
+執行時間 2026-12-29T19:43:32+08:00
 自選股 43 檔：2330, 2317, 2454, 3231, 2357, 0050, 5904, 1504, 2303, 2345, 2356, 2449, 3481, 3260, 0056, 2618, 3711, 6770, 2408, 2382, 3008, 2344, 3017, 2887, 2409, 2881, 4967, 1301, 2308, 3037, 8150, 3661, 4938, 6505, 3443, 1409, 2059, 8046, 8299, 1303, 00403A, 4958, 2412
 • 股價 / 三大法人 / 融資（FinMind）
   ↳ 2330
@@ -308,7 +308,7 @@
           len=2423291 head='資料日期,證券代號,持股分級,人數,股數,占集保庫存數比例%\r\n20261224,000218,1,0,0,0.00\r\n20261224,000218,2,0,0,0.00\r\n20261224,000218,3,0,0,0.00\r\n20261224,000218,4,0,0,0.00\r\n20261224,000218,5,0,0,0.00\r\n20261224,000218,6,0,0,0.00\r\n20261224,000218,7,0,0,0.00\r\n20261224,000218,8,0,0,0.00\r\n20261224,000218,9,0,0,0.00\r\n20261224,000218,10,0,0,0.00\r\n20261224,000218,11,0,0,0.00\r\n20261224,000218,12,0,0,0.00\r\n20261224,000218,13,0,0,0.00\r\n20261224,000218,14,0,0,0.00\r\n20261224,000218,15,1,422278902,100.00\r\n20261224,000218,16,0,0,0.00\r\n20261224,000218,17,1,422278902,100.00\r\n20261224,000560,1,0,0,0.00\r\n20261224,000560,2,0,0,0.00\r\n20261224'
   · 已是最新（20261224）
 • 基本面：今日已更新，沿用快取
-• 法說會日曆：277 場（2026-12-22 之後）
+• 法說會日曆：280 場（2026-12-22 之後）
     [GET] https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockPrice&data_id=TAIEX&start_date=2026-10-20
           len=9903 head='{"msg":"success","status":200,"data":[{"date":"2026-10-20","stock_id":"TAIEX","Trading_Volume":11317471077,"Trading_money":802947441658,"open":46712.57,"max":46967.91,"min":46163.03,"close":46292.93,"spread":-529.15,"Trading_turnover":5155199},{"date":"2026-10-21","stock_id":"TAIEX","Trading_Volume":10565743301,"Trading_money":874614166736,"open":46454.33,"max":47254.93,"min":46454.33,"close":46887.77,"spread":594.84,"Trading_turnover":4022378},{"date":"2026-10-22","stock_id":"TAIEX","Trading_Volume":11999249506,"Trading_money":933437473560,"open":46942.75,"max":47332.18,"min":46041.43,"close"'
     [GET] https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockPrice&data_id=TPEx&start_date=2026-10-20
@@ -325,6 +325,7 @@
           len=9375 head='{"msg":"success","status":200,"data":[{"date":"2026-10-20","stock_id":"Plastics","Trading_Volume":264489219,"Trading_money":39590850993,"open":481.33,"max":498.16,"min":467.33,"close":468.54,"spread":-12.79,"Trading_turnover":173931},{"date":"2026-10-21","stock_id":"Plastics","Trading_Volume":248795765,"Trading_money":45804844018,"open":468.54,"max":505.64,"min":468.54,"close":499.07,"spread":30.53,"Trading_turnover":160494},{"date":"2026-10-22","stock_id":"Plastics","Trading_Volume":230716215,"Trading_money":37423432574,"open":499.07,"max":503.67,"min":469.74,"close":472.15,"spread":-26.92,"T'
     [GET] https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockPrice&data_id=FinancialInsurance&start_date=2026-10-20
           len=10086 head='{"msg":"success","status":200,"data":[{"date":"2026-10-20","stock_id":"FinancialInsurance","Trading_Volume":379586034,"Trading_money":19377292751,"open":3715.11,"max":3715.11,"min":3618.42,"close":3627.32,"spread":-87.79,"Trading_turnover":214515},{"date":"2026-10-21","stock_id":"FinancialInsurance","Trading_Volume":395699036,"Trading_money":22032321238,"open":3627.32,"max":3723.77,"min":3626.52,"close":3719.67,"spread":92.35,"Trading_turnover":145589},{"date":"2026-10-22","stock_id":"FinancialInsurance","Trading_Volume":375522680,"Trading_money":19412308120,"open":3719.67,"max":3766.24,"min":'
+    ! 即時指數讀取失敗：<urlopen error [Errno -5] No address associated with hostname>
     [GET] https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&data_id=%5EDJI&start_date=2026-10-20
           len=6935 head='{"msg":"success","status":200,"data":[{"date":"2026-10-20","stock_id":"^DJI","Adj_Close":52495.88,"Close":52495.88,"High":52689.81,"Low":51910.92,"Open":51959.21,"Volume":368640000},{"date":"2026-10-21","stock_id":"^DJI","Adj_Close":52856.09,"Close":52856.09,"High":52860.11,"Low":52392.28,"Open":52652.85,"Volume":359380000},{"date":"2026-10-22","stock_id":"^DJI","Adj_Close":52867.98,"Close":52867.98,"High":52927.88,"Low":52508.38,"Open":52788.41,"Volume":506190000},{"date":"2026-10-23","stock_id":"^DJI","Adj_Close":52215.16,"Close":52215.16,"High":52696.7,"Low":52055.1,"Open":52696.7,"Volume":'
     [GET] https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&data_id=%5EGSPC&start_date=2026-10-20
